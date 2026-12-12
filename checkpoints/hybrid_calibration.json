@@ -1,0 +1,51 @@
+{
+  "model_name": "BepiGrooveMCNN-Hybrid",
+  "alpha_hybrid": 0.2,
+  "beta_track_a": 0.25,
+  "threshold_hybrid_mcc": 1.312267,
+  "threshold_track_a_mcc": 0.570638,
+  "z_stats": {
+    "track_a1_groove_mcnn": {
+      "mean": -2.085081100463867,
+      "std": 0.950124131275177
+    },
+    "track_a2_motif_trees": {
+      "mean": -2.332501173019409,
+      "std": 0.818314479423523
+    },
+    "track_a_merged": {
+      "mean": -2.641642815603973e-08,
+      "std": 0.9337699876556397
+    },
+    "track_b_esmc_mcnn": {
+      "mean": -2.4848649501800537,
+      "std": 1.4254272447357177
+    },
+    "track_c_prostt5_mcnn": {
+      "mean": -2.5544207096099854,
+      "std": 1.2478651271591186
+    },
+    "dual_plm_merged": {
+      "mean": 0.0,
+      "std": 0.9534342156181336
+    }
+  },
+  "verified_test_n1": {
+    "n": 9122,
+    "auroc": 0.836,
+    "auprc": 0.4635
+  },
+  "plm_backbones": {
+    "esmc": {
+      "hf_id": "Synthyra/ESMplusplus_small",
+      "dim": 960,
+      "max_len": 25
+    },
+    "prostt5": {
+      "hf_id": "Rostlab/ProstT5",
+      "prefix": "<AA2fold> ",
+      "dim": 1024,
+      "max_len": 25
+    }
+  }
+}

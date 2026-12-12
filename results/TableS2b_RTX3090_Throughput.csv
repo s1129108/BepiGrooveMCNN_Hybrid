@@ -1,0 +1,4 @@
+"Model","Samples","Latency_sec","Throughput_peptides_per_sec"
+"Groove MCNN (3-Seed)","9122","0.7948","11477.3"
+"Dual-PLM MCNN (ESM-C + ProstT5, Cached PLM)","9122","0.1168","78084.4"
+"BepiGrooveMCNN-Hybrid (Full, Cached PLM)","9122","0.9116","10006.5"

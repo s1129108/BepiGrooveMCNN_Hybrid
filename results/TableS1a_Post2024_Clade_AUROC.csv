@@ -1,0 +1,6 @@
+Cohort,Antigen_Clade,Samples,Pos_Pct,BepiGrooveMCNN_Hybrid_AUROC,iBCE_EL_AUROC
+External Post-2024 IEDB,Protozoan,75,76.0,0.7261,0.5292
+External Post-2024 IEDB,Viral,602,73.9,0.5659,0.6153
+External Post-2024 IEDB,Bacterial / Other,2002,55.4,0.7103,0.7237
+External Post-2024 IEDB,Mammalian,1013,97.0,0.4919,0.5263
+External Post-2024 IEDB,Macro-Clade Mean,3692,70.3,0.6236,0.5986

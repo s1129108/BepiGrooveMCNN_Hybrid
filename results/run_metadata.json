@@ -1,0 +1,26 @@
+﻿{
+    "best_beta_track_a":  0.25,
+    "best_alpha_hybrid":  0.2,
+    "alpha_search_range":  "[0.20, 0.80] (pre-specified hybrid constraint)",
+    "val_auroc_dual_dedicated":  0.7633,
+    "val_auroc_hybrid":  0.7589,
+    "val_auprc_hybrid":  0.2962,
+    "n_boot":  2000,
+    "gpu":  "NVIDIA GeForce RTX 3090",
+    "hybrid_fusion_design":  "Dedicated Dual-PLM (0.5*ESM-C MCNN + 0.5*ProstT5-3Di MCNN, 5-seed) + Groove MCNN (3-seed + Motif Trees)",
+    "locked_thresholds":  {
+                              "iBCE-EL":  -1.73977,
+                              "BLMPred":  -2.58983,
+                              "Peptide-only CNN (no scaffold, no SE)":  -1.63897,
+                              "+ Averaged 4-Zone Scaffold (no SE)":  -0.93771,
+                              "+ Unaveraged 34-aa Scaffold + SE [2,6,12,24,32]":  -1.2564,
+                              "Groove MCNN":  0.57064,
+                              "ProtBERT-BFD (Per-Res MCNN)":  -0.76795,
+                              "ESM-2 150M (Per-Res MCNN)":  -0.45916,
+                              "ProtT5-XL (Per-Res MCNN)":  -0.70005,
+                              "ESM-C 300M (Per-Res MCNN)":  -0.9746,
+                              "ProstT5-3Di (Per-Res MCNN)":  -0.92489,
+                              "Dual-PLM (ESM-C + ProstT5-3Di MCNN)":  1.17228,
+                              "BepiGrooveMCNN-Hybrid":  1.31227
+                          }
+}
